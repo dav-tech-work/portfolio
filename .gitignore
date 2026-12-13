@@ -216,3 +216,6 @@ sessions/
 config.env.backup.*
 # Archivos de entorno
 .env.*
+
+# Secretos: solo en el clúster (13/12/2026)
+kubernetes/porfolio-secrets.yaml
