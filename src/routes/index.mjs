@@ -5,7 +5,7 @@ import path from 'path';
 
 const router = Router();
 
-const jsPath = path.join(process.cwd(), 'data', 'public', 'assets', 'js', 'index.js');
+const jsPath = path.join(process.cwd(), 'public', 'assets', 'js', 'index.js');
 const jsInline = fs.readFileSync(jsPath, 'utf8');
 
 // Script específico para contacto
